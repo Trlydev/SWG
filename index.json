@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T16:38:50.29376903Z",
+ "generated": "2026-11-28T16:39:45.430034797Z",
  "entries": [
   {
    "slug": "60m-mega-bloc-v5-2385213638",
@@ -306,6 +306,28 @@
    "rules": [
     "namespace"
    ]
+  },
+  {
+   "slug": "atomics",
+   "name": "Atomics",
+   "author": "Amy",
+   "kind": "mod",
+   "version": "1.1.4",
+   "image": "https://raw.githubusercontent.com/Trlydev/SWG/workshop-data/thumbs/c15aa758f55154fff05a74a76b5d7988.jpg",
+   "workshop_id": "3454540789",
+   "file": "https://github.com/Trlydev/SWG/releases/download/workshop-files/atomics-1.1.4-a000bd58d138.zip",
+   "sha256": "a000bd58d13809e2e99a0f3f11f7510dd4559468b0ff94c4c2f61f8fc1650891",
+   "size": 2098622,
+   "scan_max": "none",
+   "published": "2026-11-28T16:39:45.412329442Z",
+   "first": "2026-11-28T16:39:45.412329442Z",
+   "commit": "",
+   "maintainers": [
+    "Trlydev"
+   ],
+   "owner": "Trlydev",
+   "issue": 5,
+   "approved": true
   },
   {
    "slug": "atomics-fuel-cell-3468774521",
